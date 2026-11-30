@@ -65,14 +65,6 @@ Ahora todos los apuntes son accesibles desde [ApuntesWeb](https://adrianql5.gith
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adrianql5&theme=gruvbox" />
-</p>
-
----
-
-# Música
-
-<p align="center">
   <a href="https://stats.fm/user/adrianql5">
     <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-overview.svg" width="49%" alt="Resumen de stats.fm" />
     <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-recent.svg" width="49%" alt="Última canción escuchada" />
