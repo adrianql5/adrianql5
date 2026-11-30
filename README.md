@@ -68,9 +68,21 @@ Ahora todos los apuntes son accesibles desde [ApuntesWeb](https://adrianql5.gith
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=adrianql5&theme=gruvbox" />
 </p>
 
+---
+
+# Música
+
 <p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=adrianquiroga5&cover_image=true&theme=default&show_offline=false&background_color=f5c20b&interchange=false&profanity=false&bar_color=b1974e&bar_color_cover=false">
+  <a href="https://stats.fm/user/adrianql5">
+    <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-overview.svg" width="49%" alt="Resumen de stats.fm" />
+    <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-recent.svg" width="49%" alt="Última canción escuchada" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://stats.fm/user/adrianql5">
+    <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-top-tracks.svg" width="49%" alt="Top canciones en stats.fm" />
+    <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-top-artists.svg" width="49%" alt="Top artistas en stats.fm" />
   </a>
 </p>
 
