@@ -55,15 +55,6 @@ Ahora todos los apuntes son accesibles desde [ApuntesWeb](https://adrianql5.gith
 
 ---
 
-# GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrianql5/adrianql5/output/github-snake-dark.svg" />
-    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/adrianql5/adrianql5/output/github-snake.svg" />
-  </picture>
-</p>
-
 <p align="center">
   <a href="https://stats.fm/user/adrianql5">
     <img src="https://raw.githubusercontent.com/adrianql5/adrianql5/statsfm/statsfm-overview.svg" width="49%" alt="Resumen de stats.fm" />
@@ -85,3 +76,10 @@ Ahora todos los apuntes son accesibles desde [ApuntesWeb](https://adrianql5.gith
 Si te sirve, perfecto.  
 Si encuentras algo mal, dímelo y lo arreglo.
 Si lo usas, que sea para entenderlo.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrianql5/adrianql5/output/github-snake-dark.svg" />
+    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/adrianql5/adrianql5/output/github-snake.svg" />
+  </picture>
+</p>
