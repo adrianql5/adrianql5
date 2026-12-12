@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="162" viewBox="0 0 420 162" role="img" aria-label="Mi música">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .t { fill: #fabd2f; font-size: 17px; font-weight: 700; }
+  .s { fill: #a89984; font-size: 12px; }
+  .n { fill: #ebdbb2; font-size: 14px; font-weight: 600; }
+  .a { fill: #a89984; font-size: 12px; }
+  .p { fill: #fe8019; font-size: 14px; font-weight: 700; }
+  .c { fill: #8ec07c; font-size: 12px; font-weight: 600; }
+  .row { animation: in .5s ease-out both; }
+  @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="419" height="161" rx="10" fill="#282828" stroke="#504945"/>
+<text x="20" y="32" class="t">Mi música</text>
+<text x="400" y="32" class="s" text-anchor="end">últimas 4 semanas</text>
+<g class="row" style="animation-delay:0ms"><rect x="24.0" y="50" width="87.0" height="70" rx="8" fill="#3c3836"/><text x="67.5" y="84" text-anchor="middle" style="fill:#fabd2f;font-size:20px;font-weight:700">8.507</text><text x="67.5" y="105" text-anchor="middle" class="a">minutos</text></g>
+<g class="row" style="animation-delay:120ms"><rect x="119.0" y="50" width="87.0" height="70" rx="8" fill="#3c3836"/><text x="162.5" y="84" text-anchor="middle" style="fill:#fe8019;font-size:20px;font-weight:700">3.401</text><text x="162.5" y="105" text-anchor="middle" class="a">streams</text></g>
+<g class="row" style="animation-delay:240ms"><rect x="214.0" y="50" width="87.0" height="70" rx="8" fill="#3c3836"/><text x="257.5" y="84" text-anchor="middle" style="fill:#b8bb26;font-size:20px;font-weight:700">1.498</text><text x="257.5" y="105" text-anchor="middle" class="a">canciones</text></g>
+<g class="row" style="animation-delay:360ms"><rect x="309.0" y="50" width="87.0" height="70" rx="8" fill="#3c3836"/><text x="352.5" y="84" text-anchor="middle" style="fill:#8ec07c;font-size:20px;font-weight:700">821</text><text x="352.5" y="105" text-anchor="middle" class="a">artistas</text></g>
+<text x="20" y="146" class="s">≈ 142 horas de música</text>
+</svg>
